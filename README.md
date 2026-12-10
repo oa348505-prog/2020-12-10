@@ -1,4 +1,4 @@
-# 基于 GUTA-ATCE 与 LightGBM-SHAP 的 MODIS 地表温度天底校正及 SUHII 归因分析
+# 基于 GUTA-ATCE 与 LightGBM-SHAP 的 MODIS 地表温度天底校正及UTAI归因分析
 本仓库为论文《[在这里填你的论文题目]》的实验配套代码。研究主要包含两部分：
 1. 在 Google Earth Engine (GEE) 平台构建 **GUTA-ATCE** 模型，完成 MODIS 地表温度（LST）的天底校正及地表城市热岛强度（SUHII）计算。
 2. 在本地 Python 环境下，使用 **LightGBM + SHAP** 进行驱动因素归因分析。
